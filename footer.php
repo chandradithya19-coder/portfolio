@@ -1,0 +1,1 @@
+<footer class="site-footer">© <?= date('Y') ?> Chandraditya AP · 1BI24CS037</footer></body></html>
